@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Educa Collective</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ background:#fffdfc; }
+  body{ background:#fffdfc; overflow-x:hidden; }
+  ::selection{ background:#1c1b19; color:#e4e2de; }
+  #cards-track article{ transition:background .25s; }
+  #cards-track article:hover{ background:#f5f3ef; }
+  @keyframes globe-blink{ 0%,100%{opacity:1} 50%{opacity:.15} }
+</style>
+</head>
+<body>
+
+<!-- Header + Hero -->
+<div style="padding:48px 56px 0; color:#1c1b19; font-family:'Newsreader',Georgia,serif;">
+
+  <header style="display:flex; justify-content:space-between; align-items:flex-start; gap:40px;">
+    <a id="logo" href="index.html" style="text-decoration:none; color:#1c1b19; opacity:0;">
+      <h1 style="font-size:32px; font-weight:400; line-height:0.92; letter-spacing:-0.01em; white-space:nowrap;">Educa <em style="font-style:italic;">Collective</em></h1>
+    </a>
+    <nav style="display:flex; flex-direction:column; align-items:flex-end; gap:14px; font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em; padding-top:8px;">
+      <a class="nav-link" href="index.html"      style="color:#1c1b19; text-decoration:none; border-bottom:2px solid #d12a1c; padding-bottom:3px;">HOME</a>
+      <a class="nav-link" href="mission.html"    style="color:#1c1b19; text-decoration:none;">MISSION</a>
+      <a class="nav-link" href="collective.html" style="color:#1c1b19; text-decoration:none;">COLLECTIVE</a>
+      <a class="nav-link" href="journal.html"    style="color:#1c1b19; text-decoration:none;">JOURNAL</a>
+      <a class="nav-link" href="join.html"       style="color:#d12a1c; text-decoration:none;">JOIN</a>
+    </nav>
+  </header>
+
+  <section style="padding:72px 0 88px; max-width:1180px; color:#1c1b19; font-family:'Newsreader',Georgia,serif;">
+    <h2 data-hero data-parallax style="font-size:50px; font-weight:400; line-height:1.06; letter-spacing:-0.015em;">A global collective of ambitious students. Bring an idea, find your <em style="font-style:italic;">collaborators,</em> and build it together — across the world.</h2>
+
+    <div data-hero style="display:flex; align-items:flex-end; margin-top:52px; max-width:880px;">
+      <div style="flex:1;">
+        <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#9a988f;">JOIN THE WAITLIST</div>
+        <div style="display:flex; align-items:stretch; margin-top:18px;">
+          <div style="flex:1; border-bottom:1.5px solid #1c1b19;">
+            <input id="hero-email" type="email" placeholder="you@university.edu" style="width:100%; height:64px; border:none; background:transparent; outline:none; font-family:'JetBrains Mono',monospace; font-size:20px; color:#1c1b19; letter-spacing:-0.01em;">
+          </div>
+          <button data-magnetic id="hero-btn" onclick="handleHeroSubmit()" style="flex:none; background:#1c1b19; color:#e4e2de; border:none; cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.16em; padding:0 38px; height:64px; white-space:nowrap;">REQUEST INVITE →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- Mission section — full viewport width for GSAP pin -->
+<section id="mission" style="background:#fffdfc; color:#1c1b19; font-family:'Newsreader',Georgia,serif;">
+
+  <div style="display:flex; justify-content:space-between; align-items:baseline; padding:0 56px 14px;">
+    <span data-label="0.18em" style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em; color:#1c1b19;">MISSION &amp; VISION</span>
+    <span data-fade style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em; color:#9a988f;">FOUNDED BY STUDENTS · 2026</span>
+  </div>
+  <div data-line style="height:1.5px; background:#1c1b19; margin:0 56px;"></div>
+
+  <div id="cards-outer" style="overflow:hidden; width:100vw;">
+    <div id="cards-track" style="display:flex; padding:0 56px 56px 56px; width:max-content; will-change:transform;">
+
+      <article style="flex:none; width:340px; padding:40px 28px 32px 0; display:flex; flex-direction:column; min-height:400px;">
+        <div style="font-family:'Newsreader',Georgia,serif; font-size:100px; font-weight:400; font-style:italic; line-height:0.82; color:#ede9e4; letter-spacing:-0.04em; user-select:none;">01</div>
+        <h3 style="font-size:22px; font-weight:400; line-height:1.3; margin-top:24px; flex:1;">Students shouldn't wait to do real work</h3>
+        <div style="margin-top:28px;">
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#9a988f; margin-bottom:12px;">BUILD</div>
+          <div style="height:2px; background:#9d3416; width:36px;"></div>
+        </div>
+      </article>
+
+      <article style="flex:none; width:340px; padding:40px 28px 32px; border-left:1px solid #cbc9c3; display:flex; flex-direction:column; min-height:400px;">
+        <div style="font-family:'Newsreader',Georgia,serif; font-size:100px; font-weight:400; font-style:italic; line-height:0.82; color:#ede9e4; letter-spacing:-0.04em; user-select:none;">02</div>
+        <h3 style="font-size:22px; font-weight:400; line-height:1.3; margin-top:24px; flex:1;">Your best collaborators are other students</h3>
+        <div style="margin-top:28px;">
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#9a988f; margin-bottom:12px;">CONNECT</div>
+          <div style="height:2px; background:#176b3c; width:36px;"></div>
+        </div>
+      </article>
+
+      <article style="flex:none; width:340px; padding:40px 28px 32px; border-left:1px solid #cbc9c3; display:flex; flex-direction:column; min-height:400px;">
+        <div style="font-family:'Newsreader',Georgia,serif; font-size:100px; font-weight:400; font-style:italic; line-height:0.82; color:#ede9e4; letter-spacing:-0.04em; user-select:none;">03</div>
+        <h3 style="font-size:22px; font-weight:400; line-height:1.3; margin-top:24px; flex:1;">Talent is everywhere, opportunity should be too</h3>
+        <div style="margin-top:28px;">
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#9a988f; margin-bottom:12px;">GLOBAL</div>
+          <div style="height:2px; background:#15479e; width:36px;"></div>
+        </div>
+      </article>
+
+      <article style="flex:none; width:340px; padding:40px 28px 32px; border-left:1px solid #cbc9c3; display:flex; flex-direction:column; min-height:400px;">
+        <div style="font-family:'Newsreader',Georgia,serif; font-size:100px; font-weight:400; font-style:italic; line-height:0.82; color:#ede9e4; letter-spacing:-0.04em; user-select:none;">04</div>
+        <h3 style="font-size:22px; font-weight:400; line-height:1.3; margin-top:24px; flex:1;">Finished projects, out in the world</h3>
+        <div style="margin-top:28px;">
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#9a988f; margin-bottom:12px;">SHIP</div>
+          <div style="height:2px; background:#6e5d09; width:36px;"></div>
+        </div>
+      </article>
+
+      <article style="flex:none; width:340px; padding:40px 28px 32px; border-left:1px solid #cbc9c3; display:flex; flex-direction:column; min-height:400px;">
+        <div style="font-family:'Newsreader',Georgia,serif; font-size:100px; font-weight:400; font-style:italic; line-height:0.82; color:#ede9e4; letter-spacing:-0.04em; user-select:none;">05</div>
+        <h3 style="font-size:22px; font-weight:400; line-height:1.3; margin-top:24px; flex:1;">We grow best together</h3>
+        <div style="margin-top:28px;">
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#9a988f; margin-bottom:12px;">TOGETHER</div>
+          <div style="height:2px; background:#6e2d8c; width:36px;"></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Globe / Members section — dark -->
+<section style="background:#1c1b19; color:#e4e2de; padding:56px 56px 80px;">
+
+  <div style="display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:20px; border-bottom:1px solid rgba(228,226,222,0.18); padding-bottom:28px;">
+    <div>
+      <div data-label="0.18em" style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em; color:rgba(228,226,222,0.5); margin-bottom:18px;">MEMBERS WORLDWIDE</div>
+      <h2 data-fade style="font-family:'Newsreader',Georgia,serif; font-weight:400; font-size:52px; letter-spacing:-0.025em; line-height:0.95;">A collective<br>without borders</h2>
+    </div>
+    <p data-fade style="font-family:'JetBrains Mono',monospace; font-size:13px; line-height:1.6; color:rgba(228,226,222,0.6); max-width:280px;">Every point is a team member. Drag the globe to explore who's building where.</p>
+  </div>
+
+  <div style="display:grid; grid-template-columns:1.55fr 1fr; gap:48px; align-items:center; margin-top:40px;">
+
+    <!-- Canvas -->
+    <div style="position:relative; width:100%; aspect-ratio:1/1; max-height:62vh; min-height:320px;">
+      <canvas id="globe" style="width:100%; height:100%; display:block; cursor:grab; touch-action:none;"></canvas>
+      <div style="position:absolute; left:0; bottom:0; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:rgba(228,226,222,0.3);">↔ DRAG TO EXPLORE</div>
+    </div>
+
+    <!-- Readout panel -->
+    <div data-fade style="border:1px solid rgba(228,226,222,0.2); padding:clamp(20px,2.2vw,34px);">
+      <div style="display:flex; align-items:center; gap:9px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:rgba(228,226,222,0.5); padding-bottom:20px; border-bottom:1px solid rgba(228,226,222,0.14);">
+        <span style="width:7px; height:7px; border-radius:50%; background:#e4e2de; display:inline-block; animation:globe-blink 1.5s infinite; flex-shrink:0;"></span>
+        IN FOCUS
+      </div>
+
+      <div style="padding:22px 0 6px;">
+        <div id="panel-city" style="font-family:'Newsreader',Georgia,serif; font-weight:400; font-size:40px; line-height:0.95; letter-spacing:-0.02em;"></div>
+        <div id="panel-country" style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:rgba(228,226,222,0.5); margin-top:10px;"></div>
+      </div>
+
+      <div style="display:flex; align-items:center; gap:12px; margin:18px 0 24px; padding:14px 0; border-top:1px solid rgba(228,226,222,0.14); border-bottom:1px solid rgba(228,226,222,0.14); flex-wrap:wrap;">
+        <div id="panel-name" style="font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.03em; text-transform:uppercase;"></div>
+        <div id="panel-role" style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.04em; text-transform:uppercase; color:rgba(228,226,222,0.5); border:1px solid rgba(228,226,222,0.26); padding:4px 9px; border-radius:999px; white-space:nowrap;"></div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px 14px;">
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:rgba(228,226,222,0.4); margin-bottom:6px;">Lat</div>
+          <div id="panel-lat" style="font-family:'JetBrains Mono',monospace; font-size:14px;"></div>
+        </div>
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:rgba(228,226,222,0.4); margin-bottom:6px;">Lon</div>
+          <div id="panel-lon" style="font-family:'JetBrains Mono',monospace; font-size:14px;"></div>
+        </div>
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:rgba(228,226,222,0.4); margin-bottom:6px;">Local time</div>
+          <div id="panel-time" style="font-family:'JetBrains Mono',monospace; font-size:14px;"></div>
+        </div>
+        <div>
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:rgba(228,226,222,0.4); margin-bottom:6px;">Zone</div>
+          <div id="panel-tz" style="font-family:'JetBrains Mono',monospace; font-size:13px; line-height:1.4;"></div>
+        </div>
+      </div>
+
+      <div style="margin-top:26px; display:flex; justify-content:space-between; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:rgba(228,226,222,0.35);">
+        <span>Members: 9</span><span>View: All</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Shared footer -->
+<div id="site-footer"></div>
+
+<script>
+  function handleHeroSubmit() {
+    const input = document.getElementById('hero-email');
+    const btn   = document.getElementById('hero-btn');
+    if (/.+@.+\..+/.test(input.value)) {
+      btn.textContent      = 'INVITE REQUESTED ✓';
+      btn.style.background = '#176b3c';
+      input.disabled = btn.disabled = true;
+      btn.style.cursor = 'default';
+    }
+  }
+  document.getElementById('hero-email').addEventListener('keydown', e => { if (e.key === 'Enter') handleHeroSubmit(); });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+<script src="footer.js"></script>
+<script src="animations.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script src="globe.js"></script>
+</body>
+</html>

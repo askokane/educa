@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join — Educa Collective</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ background:#fffdfc; }
+  body{ background:#fffdfc; overflow-x:hidden; }
+  ::selection{ background:#1c1b19; color:#fffdfc; }
+  input::placeholder, textarea::placeholder{ color:#b8b6ae; }
+</style>
+</head>
+<body>
+<div style="background:#fffdfc; color:#1c1b19; font-family:'Newsreader',Georgia,serif; min-height:100vh; width:100%; padding:48px 56px 0;">
+
+  <header style="display:flex; justify-content:space-between; align-items:flex-start; gap:40px;">
+    <a id="logo" href="index.html" style="text-decoration:none; color:#1c1b19; opacity:0;">
+      <h1 style="font-size:32px; font-weight:400; line-height:0.92; letter-spacing:-0.01em; white-space:nowrap;">Educa <em style="font-style:italic;">Collective</em></h1>
+    </a>
+    <nav style="display:flex; flex-direction:column; align-items:flex-end; gap:14px; font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em; padding-top:8px;">
+      <a class="nav-link" href="index.html"      style="color:#1c1b19; text-decoration:none;">HOME</a>
+      <a class="nav-link" href="mission.html"    style="color:#1c1b19; text-decoration:none;">MISSION</a>
+      <a class="nav-link" href="collective.html" style="color:#1c1b19; text-decoration:none;">COLLECTIVE</a>
+      <a class="nav-link" href="journal.html"    style="color:#1c1b19; text-decoration:none;">JOURNAL</a>
+      <a class="nav-link" href="join.html"       style="color:#d12a1c; text-decoration:none; border-bottom:2px solid #d12a1c; padding-bottom:3px;">JOIN</a>
+    </nav>
+  </header>
+
+  <section style="padding:72px 0 64px; max-width:1180px;">
+    <div data-label="0.18em" style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em; color:#9a988f; margin-bottom:26px;">JOIN</div>
+    <h2 data-hero style="font-size:50px; font-weight:400; line-height:1.06; letter-spacing:-0.015em;">Join the collective.</h2>
+    <p data-hero style="font-family:'JetBrains Mono',monospace; font-size:14px; line-height:1.7; color:#6e6c64; max-width:600px; margin-top:30px; letter-spacing:0.01em;">Request an invite with your university email, or reach the team directly. We read everything.</p>
+  </section>
+
+  <section style="margin-bottom:24px;">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; padding-bottom:14px;">
+      <span data-label="0.18em" style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em;">REQUEST AN INVITE</span>
+      <span data-fade style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em; color:#9a988f;">STUDENTS ONLY · FREE</span>
+    </div>
+    <div data-line style="height:1.5px; background:#1c1b19; margin-bottom:40px;"></div>
+    <div data-fade style="max-width:880px;">
+      <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#9a988f;">JOIN THE WAITLIST</div>
+      <div style="display:flex; align-items:stretch; margin-top:18px;">
+        <div style="flex:1; border-bottom:1.5px solid #1c1b19;">
+          <input id="waitlist-email" type="email" placeholder="you@university.edu" style="width:100%; height:64px; border:none; background:transparent; outline:none; font-family:'JetBrains Mono',monospace; font-size:20px; color:#1c1b19; letter-spacing:-0.01em;">
+        </div>
+        <button data-magnetic id="waitlist-btn" onclick="handleWaitlist()" style="flex:none; background:#1c1b19; color:#fffdfc; border:none; cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.16em; padding:0 38px; height:64px; white-space:nowrap;">REQUEST INVITE →</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-bottom:40px; margin-top:88px;">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; padding-bottom:14px;">
+      <span data-label="0.18em" style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em;">GET IN TOUCH</span>
+      <span data-fade style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em; color:#9a988f;">REPLIES IN 1–2 DAYS</span>
+    </div>
+    <div data-line style="height:1.5px; background:#1c1b19; margin-bottom:48px;"></div>
+
+    <div style="display:grid; grid-template-columns:1fr 1.4fr; gap:80px; align-items:start;">
+
+      <div data-fade>
+        <h3 style="font-size:30px; font-weight:400; line-height:1.12;">Talk to a <em style="font-style:italic;">human.</em></h3>
+        <p style="font-family:'JetBrains Mono',monospace; font-size:13px; line-height:1.7; color:#6e6c64; margin-top:18px; max-width:340px;">Prefer email? Pick the right inbox and we'll get back to you.</p>
+        <div data-stagger style="margin-top:40px; display:flex; flex-direction:column; gap:26px;">
+          <div data-stagger-child>
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.16em; color:#9a988f;">GENERAL</div>
+            <a href="mailto:hello@educacollective.org" style="font-family:'JetBrains Mono',monospace; font-size:15px; color:#1c1b19; text-decoration:none; border-bottom:1px solid #cbc9c3;">hello@educacollective.org</a>
+          </div>
+          <div data-stagger-child>
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.16em; color:#9a988f;">PRESS</div>
+            <a href="mailto:press@educacollective.org" style="font-family:'JetBrains Mono',monospace; font-size:15px; color:#1c1b19; text-decoration:none; border-bottom:1px solid #cbc9c3;">press@educacollective.org</a>
+          </div>
+          <div data-stagger-child>
+            <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.16em; color:#9a988f;">PARTNERSHIPS</div>
+            <a href="mailto:partners@educacollective.org" style="font-family:'JetBrains Mono',monospace; font-size:15px; color:#1c1b19; text-decoration:none; border-bottom:1px solid #cbc9c3;">partners@educacollective.org</a>
+          </div>
+        </div>
+      </div>
+
+      <div data-fade>
+        <div id="form-sent" style="display:none; border:1.5px solid #1c1b19; padding:48px 40px;">
+          <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.16em; color:#d12a1c;">MESSAGE SENT</div>
+          <h3 id="sent-msg" style="font-size:30px; font-weight:400; margin-top:18px; line-height:1.15;">Thanks — we'll be in touch soon.</h3>
+          <button onclick="resetForm()" style="margin-top:28px; background:transparent; border:none; cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.12em; color:#1c1b19; border-bottom:1px solid #1c1b19; padding:0 0 3px;">SEND ANOTHER →</button>
+        </div>
+        <div id="form-fields" style="display:flex; flex-direction:column; gap:30px;">
+          <label style="display:block;">
+            <span style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.16em; color:#9a988f;">YOUR NAME</span>
+            <input id="c-name" type="text" placeholder="Jane Student" style="display:block; width:100%; margin-top:12px; height:46px; border:none; border-bottom:1.5px solid #1c1b19; background:transparent; outline:none; font-family:'JetBrains Mono',monospace; font-size:17px; color:#1c1b19;">
+          </label>
+          <label style="display:block;">
+            <span style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.16em; color:#9a988f;">EMAIL</span>
+            <input id="c-email" type="email" placeholder="you@university.edu" style="display:block; width:100%; margin-top:12px; height:46px; border:none; border-bottom:1.5px solid #1c1b19; background:transparent; outline:none; font-family:'JetBrains Mono',monospace; font-size:17px; color:#1c1b19;">
+          </label>
+          <label style="display:block;">
+            <span style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.16em; color:#9a988f;">MESSAGE</span>
+            <textarea id="c-msg" placeholder="What are you building?" rows="4" style="display:block; width:100%; margin-top:12px; border:none; border-bottom:1.5px solid #1c1b19; background:transparent; outline:none; resize:vertical; font-family:'JetBrains Mono',monospace; font-size:17px; line-height:1.6; color:#1c1b19; padding-bottom:10px;"></textarea>
+          </label>
+          <div style="display:flex; align-items:center; gap:24px;">
+            <button data-magnetic onclick="handleSend()" style="background:#1c1b19; color:#fffdfc; border:none; cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.16em; padding:0 40px; height:60px;">SEND MESSAGE →</button>
+            <span id="form-error" style="font-family:'JetBrains Mono',monospace; font-size:12px; color:#d12a1c;"></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div id="site-footer" style="margin-top:64px;"></div>
+
+</div>
+<script>
+  function handleWaitlist() {
+    const input = document.getElementById('waitlist-email');
+    const btn   = document.getElementById('waitlist-btn');
+    if (/.+@.+\..+/.test(input.value)) {
+      btn.textContent = 'INVITE REQUESTED ✓';
+      btn.style.background = '#176b3c';
+      input.disabled = btn.disabled = true;
+      btn.style.cursor = 'default';
+    }
+  }
+  function handleSend() {
+    const name  = document.getElementById('c-name').value.trim();
+    const email = document.getElementById('c-email').value;
+    const msg   = document.getElementById('c-msg').value.trim();
+    const errEl = document.getElementById('form-error');
+    if (!name || !/.+@.+\..+/.test(email) || !msg) { errEl.textContent = 'Fill in every field.'; return; }
+    errEl.textContent = '';
+    document.getElementById('sent-msg').textContent = 'Thanks, ' + name.split(' ')[0] + ' — we’ll be in touch soon.';
+    document.getElementById('form-fields').style.display = 'none';
+    document.getElementById('form-sent').style.display   = 'block';
+  }
+  function resetForm() {
+    ['c-name','c-email','c-msg'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('form-error').textContent = '';
+    document.getElementById('form-sent').style.display   = 'none';
+    document.getElementById('form-fields').style.display = 'flex';
+  }
+  document.getElementById('waitlist-email').addEventListener('keydown', e => { if (e.key === 'Enter') handleWaitlist(); });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+<script src="footer.js"></script>
+<script src="animations.js"></script>
+</body>
+</html>

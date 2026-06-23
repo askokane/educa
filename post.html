@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal — Educa Collective</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ background:#fffdfc; }
+  body{ background:#fffdfc; overflow-x:hidden; font-family:'Newsreader',Georgia,serif; color:#1c1b19; }
+  ::selection{ background:#1c1b19; color:#fffdfc; }
+
+  /* ── Rendered markdown styles ───────────────────────────── */
+  .prose { max-width:680px; }
+  .prose p  { font-size:21px; line-height:1.78; letter-spacing:-0.005em; margin-bottom:28px; }
+  .prose h2 { font-size:28px; font-weight:400; line-height:1.2; letter-spacing:-0.01em; margin:52px 0 20px; }
+  .prose h3 { font-size:22px; font-weight:400; line-height:1.25; letter-spacing:-0.005em; margin:40px 0 16px; }
+  .prose ul,
+  .prose ol { font-size:21px; line-height:1.78; margin:0 0 28px 24px; }
+  .prose li { margin-bottom:8px; }
+  .prose strong { font-weight:500; }
+  .prose em    { font-style:italic; }
+  .prose blockquote {
+    border-left:2px solid #1c1b19;
+    padding-left:24px;
+    margin:36px 0;
+    font-style:italic;
+    color:#4a4844;
+  }
+  .prose blockquote p { font-size:22px; }
+  .prose code {
+    font-family:'JetBrains Mono',monospace;
+    font-size:14px;
+    background:#f0ede8;
+    padding:2px 6px;
+    border-radius:2px;
+    letter-spacing:0;
+  }
+  .prose pre {
+    background:#1c1b19;
+    color:#e4e2de;
+    padding:24px 28px;
+    overflow-x:auto;
+    margin:0 0 28px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:13px;
+    line-height:1.6;
+    letter-spacing:0;
+  }
+  .prose pre code { background:none; padding:0; color:inherit; }
+  .prose hr { border:none; border-top:1px solid #e6e4e0; margin:48px 0; }
+  .prose a { color:#1c1b19; border-bottom:1px solid #cbc9c3; text-decoration:none; }
+  .prose a:hover { border-color:#1c1b19; }
+</style>
+</head>
+<body>
+
+<!-- Nav -->
+<div style="padding:48px 56px 0;">
+  <header style="display:flex; justify-content:space-between; align-items:flex-start; gap:40px;">
+    <a id="logo" href="index.html" style="text-decoration:none; color:#1c1b19; opacity:0;">
+      <h1 style="font-size:32px; font-weight:400; line-height:0.92; letter-spacing:-0.01em; white-space:nowrap;">Educa <em style="font-style:italic;">Collective</em></h1>
+    </a>
+    <nav style="display:flex; flex-direction:column; align-items:flex-end; gap:14px; font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.18em; padding-top:8px;">
+      <a class="nav-link" href="index.html"      style="color:#1c1b19; text-decoration:none;">HOME</a>
+      <a class="nav-link" href="mission.html"    style="color:#1c1b19; text-decoration:none;">MISSION</a>
+      <a class="nav-link" href="collective.html" style="color:#1c1b19; text-decoration:none;">COLLECTIVE</a>
+      <a class="nav-link" href="journal.html"    style="color:#1c1b19; text-decoration:none; border-bottom:2px solid #d12a1c; padding-bottom:3px;">JOURNAL</a>
+      <a class="nav-link" href="join.html"       style="color:#d12a1c; text-decoration:none;">JOIN</a>
+    </nav>
+  </header>
+</div>
+
+<!-- Loading state -->
+<div id="post-loading" style="padding:96px 56px; font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.1em; color:#9a988f;">
+  LOADING…
+</div>
+
+<!-- Post content (hidden until loaded) -->
+<article id="post-article" style="display:none;">
+
+  <!-- Back link -->
+  <div style="padding:48px 56px 0;">
+    <a href="journal.html" style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#9a988f; text-decoration:none;">← JOURNAL</a>
+  </div>
+
+  <!-- Header -->
+  <header style="padding:40px 56px 56px;">
+    <div style="display:flex; align-items:center; gap:16px; margin-bottom:28px;">
+      <span id="post-date"     style="font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:0.08em; color:#1c1b19;"></span>
+      <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#cbc9c3;">·</span>
+      <span id="post-category" style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.14em;"></span>
+    </div>
+    <h1 id="post-title" style="font-size:52px; font-weight:400; line-height:1.05; letter-spacing:-0.02em; max-width:800px;"></h1>
+  </header>
+
+  <!-- Divider -->
+  <div style="height:1.5px; background:#1c1b19; margin:0 56px 64px;"></div>
+
+  <!-- Body -->
+  <div style="padding:0 56px 96px;">
+    <div id="post-body" class="prose"></div>
+  </div>
+
+</article>
+
+<!-- Error state -->
+<div id="post-error" style="display:none; padding:96px 56px;">
+  <div style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:0.18em; color:#d12a1c; margin-bottom:20px;">POST NOT FOUND</div>
+  <p style="font-size:22px; font-weight:400; margin-bottom:32px;">We couldn't find that post.</p>
+  <a href="journal.html" style="font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:0.16em; color:#1c1b19; text-decoration:none; border-bottom:1px solid #1c1b19;">← BACK TO JOURNAL</a>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@9/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+<script src="footer.js"></script>
+<script src="animations.js"></script>
+
+<script>
+(function () {
+  const params = new URLSearchParams(window.location.search);
+  const slug   = params.get('slug');
+
+  if (!slug) { showError(); return; }
+
+  fetch(`posts/${slug}.md`)
+    .then(r => { if (!r.ok) throw new Error('not found'); return r.text(); })
+    .then(text => {
+      const { meta, body } = parseFrontmatter(text);
+
+      // Update page title
+      document.title = `${meta.title || 'Post'} — Educa Collective`;
+
+      // Fill in header fields
+      document.getElementById('post-date').textContent     = meta.date     || '';
+      const catEl = document.getElementById('post-category');
+      catEl.textContent   = meta.category    || '';
+      catEl.style.color   = meta.categoryColor || '#9a988f';
+
+      document.getElementById('post-title').textContent = meta.title || '';
+
+      // Render markdown body
+      marked.setOptions({ breaks: true, gfm: true });
+      document.getElementById('post-body').innerHTML = marked.parse(body);
+
+      // Show article, hide loading
+      document.getElementById('post-loading').style.display = 'none';
+      document.getElementById('post-article').style.display = 'block';
+    })
+    .catch(() => showError());
+
+  function showError() {
+    document.getElementById('post-loading').style.display = 'none';
+    document.getElementById('post-error').style.display   = 'block';
+  }
+
+  // Parse YAML-ish frontmatter: --- key: value --- body
+  function parseFrontmatter(text) {
+    const match = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+    if (!match) return { meta: {}, body: text };
+    const meta = {};
+    match[1].split('\n').forEach(line => {
+      const colon = line.indexOf(':');
+      if (colon < 0) return;
+      const key = line.slice(0, colon).trim();
+      const val = line.slice(colon + 1).trim().replace(/^['"]|['"]$/g, '');
+      if (key) meta[key] = val;
+    });
+    return { meta, body: match[2] };
+  }
+})();
+</script>
+</body>
+</html>
